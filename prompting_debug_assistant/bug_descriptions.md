@@ -17,3 +17,8 @@
 **Intended Behavior**: Print each element of the array along with its index.  
 **Issue Type**: Off-by-one error.  
 **Notes**: The `for` loop uses `i <= total` instead of `i < total`, causing an extra iteration that prints `undefined` at the end.
+
+## Bug 5 – bug5.sh
+**Intended Behavior**: Greet every user in the array and print the total count.  
+**Issue Type**: Runtime / logical error (undefined variable).  
+**Notes**: Inside the `if` branch for `"Bob"`, `$usr` is used instead of `$user`, so it prints an empty name (`Hello, !`).
