@@ -4,5 +4,8 @@ def print_items(items):
         print(items[i])
 
 
+a = "Xsolla"
+b = "HAcktheBox"
+c = "THM"
 fruits = ["apple", "banana", "orange"]
 print_items(fruits)
