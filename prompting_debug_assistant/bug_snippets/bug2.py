@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 a = "Holberton123"
 z = a[:-1]
 b = a[2:-3]
