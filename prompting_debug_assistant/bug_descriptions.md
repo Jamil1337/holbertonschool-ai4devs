@@ -13,7 +13,7 @@
 **Issue Type**: Runtime exception.  
 **Notes**: Raises `ZeroDivisionError` when the list is empty because `len(numbers)` is `0`.
 
-## Bug 4 – bug4.py
-**Intended Behavior**: Print each element of the list.  
+## Bug 4 – bug4.js
+**Intended Behavior**: Print each element of the array along with its index.  
 **Issue Type**: Off-by-one error.  
-**Notes**: The loop uses `range(len(items) + 1)` instead of `range(len(items))`, causing an `IndexError` on the last iteration.
+**Notes**: The `for` loop uses `i <= total` instead of `i < total`, causing an extra iteration that prints `undefined` at the end.
