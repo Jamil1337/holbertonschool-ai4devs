@@ -2,7 +2,7 @@ function printItems(items) {
   const total = items.length;
   console.log("Total items:", total);
 
-  for (let i = 0; i <= total; i++) {
+  for (let i = 0; i < total; i++) {
     const current = items[i];
     console.log("Item " + i + ": " + current);
   }
