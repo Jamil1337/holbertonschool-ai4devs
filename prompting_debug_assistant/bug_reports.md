@@ -23,6 +23,7 @@
       print('zero')
   elif a < 6:
       print("less")
+**Lesson Learned: Always order mutually exclusive elif conditions from most specific to most general, and test boundary values like 0.**
 ## Bug Report – bug2.py
 - **Summary**: Logical slicing error returning the string without its last character instead of the last character itself.
 - **Root Cause**: Used `a[:-1]` (slice excluding the last element) instead of `a[-1]` (negative index of the last element).
@@ -34,6 +35,7 @@
 
   # After
   z = a[-1]
+**Lesson Learned: Remember that Python slice end indices are exclusive; use direct indexing (a[-1]) to get a single character.**
   ## Bug Report – bug3.py
 - **Summary**: Runtime `ZeroDivisionError` when calculating the average of an empty list.
 - **Root Cause**: Divided `total / count` without checking if `len(numbers)` is `0`.
@@ -54,6 +56,7 @@
   for n in numbers:
       total += n
   return total / count
+**Lesson Learned: Always guard against empty inputs and division by zero when processing collections.**
   ## Bug Report – bug4.js
 - **Summary**: Off-by-one loop error printing an extra `undefined` item.
 - **Root Cause**: Used `i <= total` in the `for` loop instead of `i < total`, accessing `items[items.length]` which is out of bounds in 0-indexed JavaScript arrays.
@@ -65,6 +68,7 @@
 
   // After
   for (let i = 0; i < total; i++) {
+**Lesson Learned: For 0-indexed arrays, loop bounds should use < length, not <= length.**
   ## Bug Report – bug5.sh
 - **Summary**: Undefined variable typo causing an empty name to be printed for `"Bob"`.
 - **Root Cause**: Inside the `if [ "$user" = "Bob" ]` branch, `$usr` was typed instead of `$user`.
@@ -76,3 +80,4 @@
 
   # After
   echo "Hello, $user!"
+**Lesson Learned: Double-check variable names in Bash scripts, since undefined variables silently expand to empty strings by default.**
